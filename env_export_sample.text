@@ -1,0 +1,5 @@
+export TF_VAR_kinde_domain="<your_kinde_domain>.kinde.com"
+export TF_VAR_kinde_client_id="<your_client_id>"
+export TF_VAR_kinde_client_secret="<your_client_secret>"
+export TF_VAR_kinde_audience="https://<your_kinde_domain>.kinde.com/api"
+export TF_VAR_kinde_scopes="create:applications create:application_redirect_uris create:application_logout_uris create:environment_variables create:feature_flags create:apis create:api_scopes create:roles create:permissions update:role_permissions"
